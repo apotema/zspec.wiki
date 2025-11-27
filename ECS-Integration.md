@@ -475,4 +475,5 @@ pub const EnemyTests = struct {
 
 - [Factory Guide](Factory-Guide) - Complete guide to ZSpec's Factory system
 - [examples/ecs_integration_test.zig](https://github.com/apotema/zspec/blob/main/examples/ecs_integration_test.zig) - Comprehensive integration examples
+- [usage/ecs/](https://github.com/apotema/zspec/tree/main/usage/ecs) - Complete example project with game entities
 - [zig-ecs Documentation](https://github.com/prime31/zig-ecs)
