@@ -6,6 +6,7 @@ ZSpec is an RSpec-like testing framework for Zig with powerful features for orga
 
 ## Documentation
 
+- [Test Runner Features](Test-Runner-Features) - Skip tests, smart stack traces, memory leak detection, and more
 - [ECS Integration](ECS-Integration) - Using ZSpec with zig-ecs for testing Entity Component Systems
 - [FSM Integration](FSM-Integration) - Using ZSpec with zigfsm for testing Finite State Machines
 - [Factory Guide](Factory-Guide) - FactoryBot-like test data generation
